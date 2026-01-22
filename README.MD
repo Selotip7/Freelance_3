@@ -41,3 +41,34 @@
 │
 ├── index.php # Redirect ke login
 └── README.md # Dokumen ini
+
+colors: {
+  primary: {
+    dark: '#065F46',     // Emerald 800 – header, sidebar
+    DEFAULT: '#047857',  // Emerald 700 – tombol utama
+    light: '#10B981',    // Emerald 500 – hover / badge
+  },
+
+  secondary: {
+    dark: '#1E293B',     // Slate 800 – teks judul
+    DEFAULT: '#334155',  // Slate 700 – teks utama
+    light: '#64748B',    // Slate 500 – teks sekunder
+  },
+
+  accent: {
+    amber: '#D97706',    // Warning (SKS penuh, alert)
+    red: '#DC2626',      // Error / delete
+    blue: '#2563EB',     // Info / link
+  },
+
+  background: {
+    body: '#F8FAFC',     // Background utama
+    card: '#FFFFFF',    // Card / table
+    muted: '#F1F5F9',   // Background table row
+  },
+
+  border: {
+    DEFAULT: '#E2E8F0',  // Border umum
+    focus: '#34D399',    // Focus input
+  }
+}
