@@ -71,3 +71,4 @@ colors: {
     DEFAULT: '#E2E8F0',  // Border umum
     focus: '#34D399',    // Focus input
   }
+}
