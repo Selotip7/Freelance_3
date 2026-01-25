@@ -1,8 +1,8 @@
 <?php
 
-require_once __DIR__ . '/config/session.php';
+// require_once __DIR__ . '/config/session.php';
 
-if (!isset($_SESSION['user'])) {
+if (isset($_SESSION['user'])) {
     $role = $_SESSION['user']['role'];
     
     if ($role === 'admin') {

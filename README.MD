@@ -18,9 +18,9 @@
 │ │ ├── edit.php # Edit mahasiswa (Orang 2)
 │ │ └── delete.php # Hapus mahasiswa (Orang 2)
 │ ├── matakuliah/ # CRUD Mata Kuliah
-│ │ ├── index.php # List MK (Orang 4)
-│ │ ├── create.php # Tambah MK (Orang 4)
-│ │ ├── store.php # Simpan MK (Orang 4)
+│ │ ├── index.php # List MK (Orang 1)
+│ │ ├── create.php # Tambah MK (Orang 1)
+│ │ ├── store.php # Simpan MK (Orang 1)
 │ │ ├── edit.php # Edit MK (Orang 4)
 │ │ └── delete.php # Hapus MK (Orang 4)
 │ └── laporan.php # Laporan KRS (Orang 4)
@@ -28,7 +28,7 @@
 ├── mahasiswa/ # Modul Mahasiswa
 │ ├── dashboard.php # Dashboard mahasiswa (Orang 3)
 │ ├── krs.php # Form KRS (Orang 3)
-│ ├── krs_store.php # Simpan KRS (Orang 3)
+│ ├── krs_store.php # Simpan KRS  (Orang 3)
 │ ├── krs_delete.php # Hapus MK dari KRS (Orang 3)
 │ └── krs_submit.php # Submit KRS (lock) (Orang 3)
 │
@@ -71,3 +71,4 @@ colors: {
     DEFAULT: '#E2E8F0',  // Border umum
     focus: '#34D399',    // Focus input
   }
+}
