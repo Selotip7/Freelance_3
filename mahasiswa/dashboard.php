@@ -279,7 +279,7 @@ $statusKrs = $totalSks > 0 ? 'Aktif' : 'Belum Mengisi';
 
     <footer class="bg-white border-t border-gray-200 mt-auto">
         <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
-            <p>&copy; <?= date('Y') ?> Universitas Anda. All rights reserved.</p>
+            <p>&copy; <?= date('Y') ?> Universitas Ahmad Dahlan V2. All rights reserved.</p>
             <p>Sistem Informasi Akademik v2.0</p>
         </div>
     </footer>
