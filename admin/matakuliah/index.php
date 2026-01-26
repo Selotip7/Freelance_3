@@ -153,7 +153,7 @@ if (isset($_SESSION['user'])) {
       </div>
       <hr>
       <div class=" flex justify-center items-center w-full" style="height: 50%;">
-        <a href="#">Kelola Mahasiswa</a>
+        <a href="../dashboard.php">Kelola Mahasiswa</a>
       </div>
     </div>
 
