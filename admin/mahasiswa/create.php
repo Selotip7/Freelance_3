@@ -112,15 +112,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         <p class="text-sm text-primary-light">Sistem Informasi Mahasiswa</p>
                     </div>
                 </div>
-                <div class="flex items-center space-x-4">
-                    <!-- <span class="text-sm">
-                        <?php //echo htmlspecialchars($_SESSION['admin_username']); ?>
-                    </span> -->
-                    <!-- <img src="https://ui-avatars.com/api/?name=
-                    <?php //echo urlencode($_SESSION['admin_username']); ?>
-                    &background=10B981&color=fff" 
-                         alt="Avatar" 
-                         class="w-10 h-10 rounded-full border-2 border-primary-light"> -->
+                <div class="flex items-center space-x-4">                    
                     <a href="../auth/logout.php" class="bg-white/10 hover:bg-red-500/80 hover:text-white text-white/90 p-2 rounded-lg transition" title="Logout">
                         <i class="fa-solid fa-power-off"></i>
                     </a>
@@ -170,7 +162,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 </nav>
             </div>
 
-            <div class="max-w-3xl">
+            <div class="max-w-3xl mx-auto">
                 <div class="bg-background-card rounded-xl shadow-lg">
                     <!-- Card Header -->
                     <div class="p-6 border-b border-border">

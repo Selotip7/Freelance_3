@@ -130,15 +130,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         <p class="text-sm text-primary-light">Sistem Informasi Mahasiswa</p>
                     </div>
                 </div>
-                <div class="flex items-center space-x-4">
-                    <!-- <span class="text-sm">
-                        <?php //echo htmlspecialchars($_SESSION['admin']); ?>
-                    </span> -->
-                    <!-- <img src="https://ui-avatars.com/api/?name=
-                    <?php //echo urlencode($_SESSION['admin']); ?>
-                    &background=10B981&color=fff" 
-                         alt="Avatar" 
-                         class="w-10 h-10 rounded-full border-2 border-primary-light"> -->
+                <div class="flex items-center space-x-4">                    
                     <a href="../auth/logout.php" class="bg-white/10 hover:bg-red-500/80 hover:text-white text-white/90 p-2 rounded-lg transition" title="Logout">
                         <i class="fa-solid fa-power-off"></i>
                     </a>
@@ -188,7 +180,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 </nav>
             </div>
 
-            <div class="max-w-3xl">
+            <div class="max-w-3xl mx-auto">
                 <?php if (!empty($errors)): ?>
                 <div class="mb-6 bg-accent-red/10 border border-accent-red rounded-lg p-4">
                     <div class="flex items-start space-x-3">
@@ -273,13 +265,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                                        min="0"
                                        max="24"
                                        value="<?php echo htmlspecialchars($mahasiswa['jumlah_sks']); ?>"
-                                       class="w-full px-4 py-3 border border-border rounded-lg focus:ring-2 focus:ring-border-focus focus:border-border-focus outline-none transition">
-                                <?php //if ($mahasiswa['jumlah_sks'] >= 24): ?>
-                                <!-- <div class="mt-2 flex items-center space-x-2 text-accent-amber">
-                                    <i class="fas fa-exclamation-triangle"></i>
-                                    <span class="text-sm font-medium">Perhatian: SKS sudah mencapai batas maksimal</span> -->
-                                </div>
-                                <?php //endif; ?>
+                                       class="w-full px-4 py-3 border border-border rounded-lg focus:ring-2 focus:ring-border-focus focus:border-border-focus outline-none transition">                                
                             </div>
 
                             <!-- Semester -->
