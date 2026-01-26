@@ -149,6 +149,7 @@ if (isset($_SESSION['user'])) {
 
     <div id="sideBar" class=" text-black sideBar fixed h-24 top-16 left-0 bg-white  shadow-lg w-80  ">
       <div class="flex justify-center items-center" style="height: 50%;">
+
         <a href="index.php">Kelola Matkul</a>
       </div>
       <hr>
