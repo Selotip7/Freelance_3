@@ -244,7 +244,7 @@ if (isset($_SESSION['user'])) {
     <div
       class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
       <p>&copy;
-        <?= date('Y') ?> Universitas Anda. All rights reserved.
+        <?= date('Y') ?> Universitas Ahmad Dahlan V2. All rights reserved.
       </p>
       <p>Sistem Informasi Akademik v2.0</p>
     </div>
