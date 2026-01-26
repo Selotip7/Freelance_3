@@ -83,7 +83,15 @@ unset($_SESSION['success']);
                         <p class="text-sm text-primary-light">Sistem Informasi Mahasiswa</p>
                     </div>
                 </div>
-                <div class="flex items-center space-x-4">                    
+                <div class="flex items-center space-x-4">
+                    <!-- <span class="text-sm">
+                        <?php// echo htmlspecialchars($_SESSION['admin_username']); ?>
+                    </span> -->
+                    <!-- <img src="https://ui-avatars.com/api/?name=
+                    <?php //echo urlencode($_SESSION['admin_username']); ?>
+                    &background=10B981&color=fff" 
+                         alt="Avatar" 
+                         class="w-10 h-10 rounded-full border-2 border-primary-light"> -->
                      <a href="../auth/logout.php" class="bg-white/10 hover:bg-red-500/80 hover:text-white text-white/90 p-2 rounded-lg transition" title="Logout">
                         <i class="fa-solid fa-power-off"></i>
                     </a>
